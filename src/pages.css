@@ -1,0 +1,277 @@
+/* Shared multipage layout, original branding, and comfortable reading sizes. */
+body{font-size:16px;line-height:1.75}
+html{scroll-padding-top:126px}
+section[id]{scroll-margin-top:126px}
+.site-header{height:120px;padding-left:44px;padding-right:44px;gap:26px}
+.original-brand{min-width:96px;width:96px;display:block;flex-shrink:0}
+.original-brand img{width:96px;height:96px;object-fit:contain;background:#050805}
+.brand-footer.original-brand{width:120px}
+.brand-footer.original-brand img{width:120px;height:120px}
+.desktop-nav{gap:23px}
+.desktop-nav a{font-size:14px}
+.desktop-nav a[aria-current=page]{color:var(--gold-dark)}
+.desktop-nav a[aria-current=page]:after{width:100%}
+.header-book{font-size:14px;min-height:46px;padding:11px 18px;white-space:nowrap}
+.nav-actions{gap:20px}
+.cart-trigger{border:0;background:transparent;position:relative;display:flex;align-items:center;justify-content:center;width:39px;height:46px;padding:0}
+.cart-count{position:absolute;top:0;right:-4px;background:var(--ink);color:var(--paper);font-size:11px;line-height:20px;min-width:20px;text-align:center;border-radius:50%;padding:0 3px}
+.announcement{height:34px;font-size:11px;letter-spacing:.8px}
+.announcement a{font-size:10px}
+.button,.text-link{font-size:14px;min-height:46px}
+.text-link{min-height:0;padding-bottom:7px}
+.eyebrow{font-size:11px;letter-spacing:1.9px}
+.hero-content .eyebrow{font-size:11px}
+.hero-description{font-size:17px;line-height:1.85;max-width:520px}
+.hero-buttons .button,.hero-secondary{font-size:14px}
+.hero-foot{font-size:10px}
+.hero-foot a{font-size:9px}
+.care-strip{gap:20px}
+.care-strip>p{font-size:13px}
+.care-strip>div>span{font-size:26px}
+.heading-aside p{font-size:16px}
+.offering>p{font-size:15px;padding-left:0}
+.offering-copy h3{font-size:29px}
+.offering-index{font-size:10px}
+.image-label{font-size:9px}
+.services-bottom,.services-bottom .inline-link{font-size:14px}
+.services-bottom{flex-wrap:wrap}
+.services-section .heading-aside{max-width:350px}
+.experience-copy>p:not(.eyebrow){font-size:16px;max-width:none}
+.experience-copy{padding:64px 58px}
+.experience-copy h2{font-size:52px;white-space:normal}
+.experience-copy>.eyebrow{font-size:10px}
+.experience-details p{font-size:14px}
+.experience-details>div>span{font-size:11px}
+.section-heading .eyebrow{font-size:11px}
+.artist-role{font-size:11px}
+.artist-card>p{font-size:16px;min-height:84px}
+.artist-card .text-link{font-size:14px}
+.section-note{font-size:13px;line-height:1.8}
+.testimonial-inner>.eyebrow{font-size:11px}
+.review-live>p{font-size:14px}
+.review-source{font-size:12px}
+.review-controls>span{font-size:13px}
+.review-live{min-height:245px}
+.visit-copy>p:not(.eyebrow){font-size:16px}
+.visit-info span,.visit-info strong{font-size:16px}
+.visit-info small{font-size:13px}
+.visit-info{gap:23px}
+.visit-section{padding-top:65px}
+.visit-copy>.eyebrow{font-size:11px}
+.map-card small{font-size:13px}
+.map-caption{font-size:9px}
+.faq-section .eyebrow{font-size:11px}
+.faq-item>button,.faq-item p{font-size:16px}
+.final-cta .eyebrow{font-size:11px}
+.final-cta p:last-child{font-size:14px}
+.footer-main{grid-template-columns:1.1fr 1fr 1fr;gap:60px}
+.footer-links{font-size:15px;gap:14px 20px;grid-template-columns:1fr 1fr}
+.footer-main>div:first-child>p{font-size:15px}
+.footer-contact>a:first-child{font-size:21px}
+.footer-contact>span{font-size:15px}
+.footer-bottom{font-size:11px;line-height:1.7;min-height:72px;flex-wrap:wrap;padding:18px 0}
+.footer-socials{display:flex;gap:12px;margin-top:15px;flex-wrap:wrap}
+.footer-socials>a{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);min-height:43px;padding:9px 13px;font-size:14px;transition:background .2s}
+.footer-socials>a:hover{background:var(--sage)}
+.page-intro{max-width:1440px;margin:auto;display:grid;background:#efede5;border-bottom:1px solid var(--line)}
+.page-intro.with-image{grid-template-columns:1.2fr .8fr}
+.page-intro-copy{padding:40px 76px 65px}
+.breadcrumb{display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.15px;color:var(--muted);margin-bottom:35px}
+.breadcrumb a{text-decoration:underline;text-underline-offset:4px}
+.page-intro .eyebrow{color:var(--gold-dark);margin-bottom:18px}
+.page-intro h1{font-size:clamp(55px,5.7vw,82px);letter-spacing:-2px;line-height:1.02;max-width:1100px}
+.page-intro-description{font-size:18px;line-height:1.85;max-width:670px;color:var(--muted);margin-top:24px}
+.page-intro-image{position:relative;min-height:430px;overflow:hidden}
+.page-intro-image img{height:100%;position:absolute;inset:0;object-position:center 44%}
+.intro-image-salon img{object-position:center 55%}
+.page-intro.compact-intro .page-intro-copy{padding-bottom:45px}
+.page-intro.compact-intro h1{font-size:65px}
+.page-intro.compact-intro h1 br{display:none}
+.page-intro.compact-intro h1 em{margin-left:15px}
+.home-about-link{max-width:1440px;padding:0 76px 50px;display:flex;justify-content:space-between;gap:25px;margin:auto;font-family:var(--serif);font-size:29px}
+.home-about-link>a{font-family:var(--sans);align-self:center}
+.service-catalog{display:grid;grid-template-columns:255px 1fr;gap:70px;align-items:start}
+.category-sidebar{position:sticky;top:155px}
+.category-sidebar>.eyebrow{margin-bottom:20px;color:var(--gold-dark)}
+.category-sidebar nav{display:grid;border-top:1px solid var(--line)}
+.category-sidebar nav>button{border:0;border-bottom:1px solid var(--line);background:transparent;padding:18px 0;display:flex;align-items:center;justify-content:space-between;gap:10px;text-align:left;font-size:16px}
+.category-sidebar nav>button>span:last-child{color:var(--muted);font-size:13px}
+.category-sidebar nav>button.active{color:var(--gold-dark);font-weight:550;border-bottom-color:var(--gold-dark)}
+.category-sidebar nav>button:hover{color:var(--gold-dark)}
+.category-help{padding:24px;background:var(--sage);margin-top:35px}
+.category-help>svg{color:var(--gold-dark)}
+.category-help h2{font-size:28px;letter-spacing:-.5px;margin:12px 0}
+.category-help p{font-size:14px;color:var(--muted)}
+.category-help a{font-size:14px;display:inline-block;text-decoration:underline;text-underline-offset:4px;margin-top:17px}
+.catalog-heading{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.catalog-heading h2{font-size:47px}
+.catalog-heading>span{font-size:14px;white-space:nowrap;color:var(--muted)}
+.pricing-note{font-size:13px;line-height:1.8;color:#6e634e;background:#eee9df;padding:13px 17px;margin-top:20px}
+.catalog-service{display:grid;grid-template-columns:1fr 180px;gap:30px;padding:32px 0;border-bottom:1px solid var(--line);align-items:center}
+.catalog-service h3{font-size:34px;line-height:1.12}
+.catalog-service p{font-size:16px;line-height:1.8;color:var(--muted);margin-top:13px;max-width:510px}
+.catalog-service-meta{display:flex;gap:8px;align-items:center;color:var(--gold-dark);font-size:14px;margin-top:15px}
+.catalog-service-action{display:grid;justify-items:end;gap:19px}
+.catalog-service-action>strong{font-size:17px;font-weight:450}
+.catalog-service-action .button{gap:12px;padding:12px 17px;min-width:165px}
+.service-inclusions{padding:30px;background:var(--sage);margin-top:35px}
+.service-inclusions>.eyebrow{color:var(--gold-dark)}
+.service-inclusions h3{font-size:31px;line-height:1.2;margin:12px 0 15px}
+.service-inclusions>p:not(.eyebrow){font-size:16px;color:var(--muted);line-height:1.85;margin-bottom:20px}
+.about-story{display:grid;grid-template-columns:.85fr 1.15fr;gap:90px;align-items:center}
+.about-logo-panel{background:#050805;padding:48px 30px 40px;display:grid;justify-items:center;gap:20px;min-height:470px;align-content:center}
+.about-logo-panel>img{width:min(100%,320px);height:auto;object-fit:contain}
+.about-logo-panel>span{font-size:10px;letter-spacing:2px;color:#cfcebd;text-align:center}
+.about-story-copy>.eyebrow{color:var(--gold-dark);margin-bottom:18px}
+.about-story-copy h2{font-size:55px;margin-bottom:28px}
+.about-story-copy>p:not(.eyebrow){font-size:17px;line-height:1.9;color:var(--muted);margin-bottom:18px}
+.about-story-copy>.text-link{margin-top:10px}
+.about-values{padding-top:0}
+.values-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:45px}
+.values-grid>article{border-top:1px solid var(--line);padding-top:28px}
+.values-grid svg{color:var(--gold-dark)}
+.values-grid h3{font-size:33px;margin:20px 0 15px;line-height:1.15}
+.values-grid p{font-size:16px;color:var(--muted);line-height:1.85}
+.about-visit-band{text-align:center;padding:75px 30px;background:var(--sage)}
+.about-visit-band>.eyebrow{color:var(--gold-dark);margin-bottom:20px}
+.about-visit-band>p:not(.eyebrow){font-size:16px;margin:25px 0;color:var(--muted)}
+.about-visit-band .button{border-color:#858675}
+.artist-match,.profile-next,.real-gems,.visit-planning{display:grid;grid-template-columns:1fr 1fr;gap:85px;border-top:1px solid var(--line)}
+.artist-match .eyebrow,.profile-next .eyebrow,.real-gems .eyebrow,.visit-planning .eyebrow{color:var(--gold-dark);margin-bottom:18px}
+.artist-match>div>p:not(.eyebrow),.real-gems>div>p:not(.eyebrow),.visit-planning p:not(.eyebrow){font-size:17px;color:var(--muted);line-height:1.9;margin-bottom:25px}
+.artist-profile-page{display:grid;grid-template-columns:.8fr 1.2fr;gap:85px;align-items:center}
+.profile-portrait-concept{height:550px;display:flex;align-items:center;justify-content:center;background:#e6e4d9;position:relative;overflow:hidden}
+.profile-portrait-concept>.artist-orbit{width:340px;height:450px}
+.profile-portrait-concept>span{font-family:var(--serif);font-size:260px;font-style:italic;color:#888b71;line-height:1;z-index:1}
+.profile-portrait-concept>p{position:absolute;bottom:30px;font-size:11px;letter-spacing:3px;color:#74795c}
+.artist-profile-copy>.eyebrow{font-size:12px;text-transform:uppercase;color:var(--gold-dark);margin:22px 0 16px}
+.artist-profile-copy h1{font-size:80px;letter-spacing:-2px}
+.artist-profile-copy>.profile-lead{font-size:20px;margin-top:25px;color:var(--ink)}
+.artist-profile-copy>p:not(.eyebrow){font-size:16px;color:var(--muted);line-height:1.85;margin-top:18px}
+.profile-approach{margin:25px 0;padding-top:25px;border-top:1px solid var(--line)}
+.profile-approach h2{font-size:32px;letter-spacing:-.5px;margin-bottom:13px}
+.profile-approach p{font-size:16px;color:var(--muted)}
+.artist-profile-copy>p.profile-approval-note{font-size:12px;margin-top:22px}
+.profile-next>div:last-child{display:grid;align-content:center}
+.profile-next>div>a{font-size:16px;border-bottom:1px solid var(--line);padding:17px 0}
+.profile-next>div>a:hover{color:var(--gold-dark)}
+.gallery-toolbar{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-bottom:40px;flex-wrap:wrap}
+.gallery-toolbar>p{font-size:11px;letter-spacing:1.5px;color:var(--gold-dark)}
+.gallery-toolbar>div{display:flex;gap:8px;flex-wrap:wrap}
+.gallery-toolbar button{border:1px solid var(--line);padding:9px 15px;background:transparent;font-size:14px}
+.gallery-toolbar button.active{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.inspiration-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;grid-auto-flow:dense}
+.inspiration-card{min-width:0}
+.inspiration-card>button:first-child{position:relative;width:100%;background:#d7d1c3;border:0;padding:0;overflow:hidden}
+.inspiration-card>button>img{height:470px;transition:transform .7s;object-position:62% center}
+.inspiration-card>button:hover>img{transform:scale(1.05)}
+.inspiration-expand{position:absolute;right:18px;bottom:18px;background:var(--paper);width:36px;height:36px;display:flex;align-items:center;justify-content:center;border-radius:50%}
+.inspiration-card>span{display:block;font-size:11px;letter-spacing:1.7px;text-transform:uppercase;color:var(--gold-dark);margin:22px 0 12px}
+.inspiration-card h2{font-size:35px;letter-spacing:-.7px;line-height:1.1}
+.inspiration-card>p{font-size:16px;color:var(--muted);margin:17px 0 21px;line-height:1.85;min-height:90px}
+.single-inspiration{grid-template-columns:1fr 1fr}
+.single-inspiration>article{display:contents}
+.single-inspiration>article>button:first-child{grid-row:span 5}
+.single-inspiration>article>button>img{height:600px}
+.single-inspiration>article>span{align-self:end;margin-top:100px}
+.single-inspiration>article>p{min-height:0}
+.single-inspiration>article>.text-link{justify-self:start;align-self:start;margin-bottom:90px}
+.real-social-links{display:flex;gap:12px;flex-wrap:wrap}
+.real-social-links .button{gap:12px}
+.visit-planning h3{font-size:30px;line-height:1.2;margin-bottom:15px}
+.visit-planning h3:not(:first-child){margin-top:32px}
+.visit-planning-actions{display:flex;gap:12px;flex-wrap:wrap}
+.booking-page{padding-top:55px;padding-bottom:75px}
+.booking-inline{width:100%;padding:36px;background:var(--paper);border:1px solid var(--line)}
+.booking-inline .booking-main{min-height:450px}
+.booking-inline .booking-layout{grid-template-columns:1.65fr 1fr;gap:40px;margin:30px 0}
+.booking-inline .booking-brand{font-size:12px;letter-spacing:1.6px}
+.booking-inline .demo-badge{font-size:10px;padding:4px 8px}
+.booking-inline .booking-steps>li{font-size:14px;padding:20px 0;gap:12px}
+.booking-inline .booking-steps>li>span:first-child{width:28px;height:28px;font-size:12px}
+.booking-inline .booking-heading h2{font-size:42px;margin:12px 0 20px}
+.booking-inline .booking-heading .eyebrow{font-size:11px}
+.booking-inline .booking-notice{font-size:13px;line-height:1.8;padding:13px 16px}
+.booking-inline .booking-tabs button,.booking-inline .booking-main .booking-tabs button{font-size:14px;padding:10px 14px}
+.booking-inline .service-option{padding:20px;gap:25px}
+.booking-inline .service-option strong{font-size:17px;line-height:1.5}
+.booking-inline .service-description{font-size:15px;line-height:1.8;margin:8px 0 12px}
+.booking-inline .service-meta{font-size:14px}
+.booking-inline .select-check{width:29px;height:29px}
+.booking-inline .booking-summary{padding:28px;min-height:360px}
+.booking-inline .booking-summary>.eyebrow{font-size:11px}
+.booking-inline .summary-service{font-size:15px;padding:15px 0;line-height:1.6}
+.booking-inline .summary-service small{font-size:13px}
+.booking-inline .summary-service>button{padding:4px}
+.booking-inline .summary-details>span{font-size:14px;line-height:1.7}
+.booking-inline .summary-total>span{font-size:14px}
+.booking-inline .summary-total>strong{font-size:32px}
+.booking-inline .booking-summary>.fine-print{font-size:12px}
+.booking-inline .summary-bottom>span{font-size:23px}
+.booking-inline .artist-option{padding:18px;gap:18px}
+.booking-inline .artist-option strong{font-size:16px}
+.booking-inline .artist-option small{font-size:14px}
+.booking-inline .artist-initial{width:43px;height:47px;font-size:32px}
+.booking-inline .artist-options>.fine-print,.booking-inline .booking-main>.fine-print{font-size:13px}
+.booking-inline .calendar-top>strong{font-size:17px}
+.booking-inline .calendar-top .icon-button{width:38px;height:38px}
+.booking-inline .date-options>button{padding:16px 0 13px;gap:3px}
+.booking-inline .date-options>button>span{font-size:13px}
+.booking-inline .date-options>button>strong{font-size:24px}
+.booking-inline .field-label{font-size:16px}
+.booking-inline .field-label>span{font-size:13px}
+.booking-inline .time-options>button{font-size:15px;padding:13px}
+.booking-inline .details-fields>label{font-size:15px}
+.booking-inline .details-fields>label>span{font-size:13px}
+.booking-inline .details-fields input,.booking-inline .details-fields textarea{font-size:16px;padding:13px 15px}
+.booking-inline .details-fields .fine-print{font-size:13px}
+.booking-inline .booking-footer>.button{font-size:15px;min-height:50px}
+.booking-inline .booking-footer>.text-link{font-size:14px}
+.booking-inline .booking-success>p:not(.eyebrow){font-size:16px}
+.booking-inline .success-summary{font-size:16px;padding:25px}
+.booking-inline .success-summary>span{font-size:14px}
+.booking-inline .booking-success .text-link{font-size:14px}
+.booking-page-support{text-align:center;font-size:15px;color:var(--muted);padding-top:30px}
+.booking-page-support>a{text-decoration:underline;text-underline-offset:4px}
+.cart-page{min-height:500px}
+.cart-content{display:grid;grid-template-columns:1.5fr 1fr;gap:70px;align-items:start}
+.cart-item{display:grid;grid-template-columns:86px 1fr auto;gap:22px;padding:25px 0;border-bottom:1px solid var(--line);align-items:start}
+.cart-item:first-child{padding-top:0}
+.cart-item>img{width:86px;height:106px;object-fit:cover}
+.cart-category{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--gold-dark)}
+.cart-item h3{font-size:28px;line-height:1.2;margin:6px 0 10px}
+.cart-item p{font-size:14px;color:var(--muted)}
+.cart-item>strong{font-size:17px;font-weight:450;padding-top:22px}
+.cart-remove{padding:6px 0 0;border:0;background:transparent;font-size:13px;color:var(--muted);text-decoration:underline;text-underline-offset:3px}
+.clear-cart{margin-top:22px;font-size:13px}
+.cart-order-summary{padding:30px;background:var(--sage);position:sticky;top:150px}
+.cart-order-summary>.eyebrow{color:var(--gold-dark);margin-bottom:25px}
+.cart-order-summary>div{display:flex;align-items:center;justify-content:space-between;gap:15px;font-size:15px;margin-bottom:20px}
+.cart-order-summary>.cart-subtotal{border-top:1px solid #cccdbc;padding-top:20px;line-height:1.6;align-items:flex-start}
+.cart-subtotal>strong{font-family:var(--serif);font-size:36px;font-weight:500;line-height:1;white-space:nowrap}
+.cart-order-summary>p:not(.eyebrow){font-size:13px;line-height:1.9;color:var(--muted);margin-bottom:22px}
+.cart-order-summary>.button{width:100%;font-size:15px}
+.cart-continue{display:block;text-align:center;font-size:14px;text-decoration:underline;text-underline-offset:4px;margin-top:18px}
+.empty-cart{max-width:550px;text-align:center;margin:auto;padding:10px 0 30px}
+.empty-cart-icon{width:80px;height:80px;border:1px solid var(--line);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 30px;color:var(--gold-dark)}
+.empty-cart h2{font-size:53px;letter-spacing:-1px;margin-bottom:24px}
+.empty-cart>p{font-size:16px;color:var(--muted);line-height:1.9;margin-bottom:28px}
+.cart-drawer{width:650px;margin:0 0 0 auto;max-height:100dvh;height:100dvh;max-width:100vw;padding:45px 35px}
+.cart-drawer h2{font-size:47px;margin-top:15px}
+.cart-drawer-intro{font-size:15px;color:var(--muted);margin:15px 0 32px}
+.drawer-cart-content{display:flex;flex-direction:column;gap:30px}
+.drawer-cart-content>*{width:100%}
+.drawer-cart-content .cart-item{grid-template-columns:70px 1fr auto;gap:17px}
+.drawer-cart-content .cart-item>img{width:70px;height:95px}
+.drawer-cart-content .cart-item h3{font-size:25px}
+.drawer-cart-content .cart-item p{font-size:13px}
+.drawer-cart-content .cart-order-summary{position:static;padding:25px}
+.cart-drawer .view-cart-page{font-size:14px;margin-top:26px}
+.cart-drawer .eyebrow{font-size:11px}
+.not-found-actions{display:flex;gap:15px}
+.mobile-cart-link{display:flex;gap:9px;align-items:center;border:0;background:none;padding:0;font-size:14px;text-align:left}
+@media(max-width:1200px){.site-header{padding:0 30px;gap:22px}.desktop-nav{gap:18px}.desktop-nav a{font-size:13px}.nav-actions{gap:14px}.care-strip{flex-wrap:wrap;gap:18px}.care-strip>div{width:100%;justify-content:center}.care-divider{display:none}.care-strip>p{font-size:13px}.section-shell{padding:75px 45px}.page-intro-copy{padding:35px 45px 55px}.page-intro-description{font-size:17px}.page-intro h1{font-size:65px}.service-catalog{grid-template-columns:210px 1fr;gap:45px}.catalog-service{grid-template-columns:1fr 150px;gap:22px}.catalog-service-action .button{min-width:140px;font-size:13px;padding:11px}.catalog-service h3{font-size:31px}.experience-copy{padding:50px 40px}.experience-copy h2{font-size:45px}.experience-details p{font-size:13px}.about-story{gap:55px}.about-story-copy h2{font-size:47px}.values-grid{gap:30px}.artist-profile-page{gap:55px}.artist-profile-copy h1{font-size:68px}.inspiration-card>button>img{height:390px}.inspiration-card h2{font-size:31px}.inspiration-card>p{font-size:15px;min-height:115px}.booking-inline .booking-layout{gap:25px}.cart-content{gap:40px}.footer-main{gap:35px}.home-about-link{padding-left:45px;padding-right:45px}}
+@media(max-width:1100px){.desktop-nav{display:none}.mobile-toggle{display:flex;border:0}.header-book{font-size:14px}.site-header{height:108px}.original-brand,.original-brand img{width:86px;height:86px;min-width:86px}.mobile-nav>a{font-size:16px;padding:14px 0}.mobile-nav>a[aria-current=page]{color:var(--gold-dark)}.nav-actions{gap:22px}.page-intro.with-image{grid-template-columns:1.15fr .85fr}.page-intro h1{font-size:60px}.hero-content h1{font-size:80px}.offering>p{font-size:15px}.offering-copy h3{font-size:27px}.care-strip>div>span{font-size:27px}.about-story{gap:40px}.about-logo-panel{min-height:420px}.about-story-copy>p:not(.eyebrow){font-size:16px}.values-grid h3{font-size:29px}.artist-profile-page{grid-template-columns:.8fr 1.2fr;gap:40px}.artist-profile-copy h1{font-size:60px}.profile-portrait-concept{height:530px}.profile-portrait-concept>span{font-size:220px}.gallery-toolbar{display:block}.gallery-toolbar>div{margin-top:20px}.inspiration-grid{gap:20px}.inspiration-card>button>img{height:340px}.inspiration-card h2{font-size:29px}.inspiration-card>p{min-height:145px}.single-inspiration>article>p{min-height:0}.single-inspiration>article>button>img{height:600px}.artist-match,.real-gems,.visit-planning,.profile-next{gap:45px}.booking-inline .booking-layout{grid-template-columns:1.5fr 1fr;gap:20px}.booking-inline{padding:28px}.booking-inline .booking-summary{padding:20px}.booking-inline .booking-main .booking-tabs button{font-size:12px;padding:8px 11px}.booking-inline .service-option{padding:16px}.booking-inline .service-option strong{font-size:16px}.booking-inline .service-description{font-size:14px}.booking-inline .summary-service{font-size:14px}.booking-inline .summary-total{display:block}.booking-inline .summary-total>strong{display:block;margin-top:9px}.cart-item{grid-template-columns:70px 1fr auto;gap:15px}.cart-item>img{width:70px;height:98px}.cart-item h3{font-size:25px}.cart-content{gap:30px}.cart-order-summary{padding:24px}.footer-main{grid-template-columns:1fr 1.1fr 1.2fr}.footer-links{font-size:14px}.footer-contact>a:first-child{font-size:19px}.footer-main>div:first-child>p{font-size:14px}}
+@media(max-width:800px){.section-shell{padding:65px 28px}.page-intro-copy{padding:28px 30px 45px}.page-intro h1{font-size:54px}.page-intro-description{font-size:16px}.page-intro-image{min-height:420px}.breadcrumb{font-size:12px;margin-bottom:25px}.service-catalog{grid-template-columns:1fr;gap:30px}.category-sidebar{position:static}.category-sidebar nav{display:flex;flex-wrap:wrap;gap:8px;border:0}.category-sidebar nav>button{padding:11px 14px;border:1px solid var(--line);gap:15px;font-size:14px}.category-sidebar nav>button.active{background:var(--ink);color:white;border-color:var(--ink)}.category-sidebar nav>button.active>span:last-child{color:var(--gold)}.category-help{display:none}.catalog-service{grid-template-columns:1fr 170px}.catalog-service-action .button{min-width:165px;font-size:14px}.about-story{grid-template-columns:1fr;gap:40px}.about-logo-panel{min-height:0;padding:40px}.about-logo-panel>img{max-width:250px}.about-story-copy{max-width:none}.values-grid{gap:25px}.values-grid h3{font-size:29px}.values-grid p{font-size:15px}.artist-profile-page{grid-template-columns:1fr;gap:40px}.profile-portrait-concept{height:340px}.profile-portrait-concept>span{font-size:200px}.profile-portrait-concept>.artist-orbit{width:300px;height:400px}.artist-profile-copy .breadcrumb{margin-bottom:18px}.inspiration-grid{grid-template-columns:1fr 1fr}.inspiration-card:last-child:not(:first-child){grid-column:span 2;display:grid;grid-template-columns:1fr 1fr;gap:0 25px}.inspiration-card:last-child:not(:first-child)>button:first-child{grid-row:span 5}.inspiration-card:last-child:not(:first-child)>span{align-self:end;margin-top:35px}.inspiration-card:last-child:not(:first-child)>.text-link{justify-self:start;align-self:start}.inspiration-card:last-child:not(:first-child)>p{min-height:0}.inspiration-card>p{min-height:100px}.single-inspiration>article>button>img{height:500px}.single-inspiration>article>span{margin-top:50px}.single-inspiration>article>.text-link{margin-bottom:40px}.artist-match,.real-gems,.visit-planning,.profile-next{gap:30px}.artist-match h2,.real-gems h2,.visit-planning h2,.profile-next h2{font-size:43px}.booking-inline .booking-layout{display:flex;flex-direction:column;gap:28px}.booking-inline .booking-main{min-height:0}.booking-inline .booking-main .booking-tabs button{font-size:14px}.booking-inline .summary-total{display:flex}.booking-inline .summary-total>strong{margin:0}.booking-inline .booking-summary{min-height:0;padding:25px}.cart-content{grid-template-columns:1fr}.cart-order-summary{position:static}.footer-main{grid-template-columns:1fr 1fr;gap:35px}.footer-main>div:first-child{grid-column:span 2;display:flex;align-items:center;gap:30px}.footer-main>div:first-child>p{margin:0;font-size:15px}.footer-contact>span{font-size:14px}.footer-links{font-size:15px}.home-about-link{padding:0 28px 40px;font-size:26px}.hero-content h1{font-size:72px}.hero-content{padding-left:30px}.hero-foot{left:30px;right:30px}.experience-copy{padding:40px 30px}.experience-copy h2{font-size:39px}.experience-details p{font-size:12px}.experience-copy>p:not(.eyebrow){font-size:15px}.artist-card>p{min-height:110px;font-size:15px}}
+@media(max-width:700px){html{scroll-padding-top:100px}.site-header{height:96px;padding:0 20px;gap:15px}.original-brand,.original-brand img{width:76px;height:76px;min-width:76px}.nav-actions{gap:17px}.header-book{font-size:14px;padding:10px 15px;min-height:43px}.cart-trigger{width:32px}.cart-trigger>svg{width:22px}.cart-count{font-size:10px;line-height:18px;min-width:18px}.mobile-toggle{width:32px}.announcement{height:31px;font-size:10px;letter-spacing:.35px}.hero-content{padding:160px 25px 100px}.hero-content h1{font-size:clamp(46px,10.5vw,70px)}.hero-content .eyebrow{font-size:9px;letter-spacing:1.7px}.hero-description{font-size:16px;max-width:440px}.hero-buttons{gap:21px}.hero-buttons .button{font-size:14px;padding:13px 19px}.hero-secondary{font-size:14px}.hero-foot{font-size:8px;left:25px;right:25px}.hero-foot a{font-size:7px}.care-strip{padding:23px 20px;gap:13px 10px}.care-strip>div>span{font-size:24px}.care-strip>p{font-size:11px}.section-shell{padding:60px 24px}.section-heading .eyebrow{font-size:10px}.heading-aside{display:block;margin-top:23px}.heading-aside p{font-size:16px;line-height:1.8}.heading-aside .text-link{max-width:none;font-size:14px;margin-top:18px;gap:17px}.offering-copy h3{font-size:25px;white-space:normal}.offering-copy{gap:8px}.offering-index{font-size:10px}.offering>p{font-size:14px;margin-top:9px}.image-label{font-size:8px}.services-bottom,.services-bottom .inline-link{font-size:14px;line-height:1.9}.services-bottom{gap:20px}.experience-copy{padding:45px 26px}.experience-copy h2{font-size:45px}.experience-copy>.eyebrow{font-size:10px}.experience-copy>p:not(.eyebrow){font-size:16px}.experience-details p{font-size:14px;line-height:1.8}.experience-details>div{align-items:flex-start;gap:12px;padding:6px 0}.experience-details>div>span{padding-top:3px}.experience-copy .text-link{font-size:14px}.home-about-link{padding:0 24px 35px;display:block;font-size:26px}.home-about-link>.text-link{margin-top:15px;font-size:14px;display:flex;width:max-content}.page-intro.with-image{display:flex;flex-direction:column}.page-intro-copy{padding:24px 25px 40px}.page-intro h1{font-size:clamp(46px,11vw,65px);letter-spacing:-1.4px}.page-intro .eyebrow{font-size:10px;margin-bottom:17px}.page-intro-description{font-size:17px;line-height:1.8;margin-top:21px}.page-intro-image{height:245px;min-height:245px}.page-intro-image img{object-position:center 45%}.intro-image-salon img{object-position:center 45%}.breadcrumb{font-size:12px;margin-bottom:28px;flex-wrap:wrap}.page-intro.compact-intro h1{font-size:48px}.page-intro.compact-intro h1 br{display:block}.page-intro.compact-intro h1 em{margin:0}.page-intro.compact-intro .page-intro-copy{padding-bottom:35px}.category-sidebar>.eyebrow{font-size:10px;margin-bottom:18px}.category-sidebar nav>button{font-size:14px;padding:10px 13px;gap:11px}.category-sidebar nav>button>span:last-child{font-size:12px}.catalog-heading h2{font-size:37px}.catalog-heading>span{font-size:13px}.pricing-note{font-size:13px;padding:14px}.catalog-service{grid-template-columns:1fr;gap:20px;padding:28px 0}.catalog-service h3{font-size:31px}.catalog-service p{font-size:16px;margin-top:12px}.catalog-service-action{display:flex;align-items:center;justify-content:space-between;gap:15px}.catalog-service-action>strong{font-size:16px}.catalog-service-action .button{min-width:155px;font-size:14px}.service-inclusions{padding:25px;margin-top:30px}.service-inclusions h3{font-size:30px}.service-inclusions>.eyebrow{font-size:10px}.service-inclusions>p:not(.eyebrow){font-size:16px}.about-story{gap:35px}.about-logo-panel{padding:30px 25px}.about-logo-panel>img{max-width:230px}.about-logo-panel>span{font-size:9px;letter-spacing:1.6px}.about-story-copy h2{font-size:45px;margin-bottom:23px}.about-story-copy>.eyebrow{font-size:10px}.about-story-copy>p:not(.eyebrow){font-size:17px}.about-values{padding-top:0}.values-grid{grid-template-columns:1fr;gap:28px}.values-grid>article{padding-top:25px}.values-grid h3{font-size:33px;margin-top:16px}.values-grid p{font-size:16px}.about-visit-band{padding:60px 25px}.about-visit-band h2{font-size:46px}.about-visit-band>.eyebrow{font-size:10px}.artist-card{grid-template-columns:105px 1fr;column-gap:20px}.artist-art{height:205px}.artist-card h3{font-size:35px}.artist-role{font-size:10px;line-height:1.6}.artist-card>p{font-size:15px;min-height:0;line-height:1.8}.artist-card>.text-link{font-size:14px}.artists-grid{gap:35px}.artists-section .section-note{font-size:13px;text-align:left}.artist-match,.profile-next,.real-gems,.visit-planning{grid-template-columns:1fr;gap:27px}.artist-match h2,.profile-next h2,.real-gems h2,.visit-planning h2{font-size:47px}.artist-match .eyebrow,.profile-next .eyebrow,.real-gems .eyebrow,.visit-planning .eyebrow{font-size:10px}.artist-match>div>p:not(.eyebrow),.real-gems>div>p:not(.eyebrow),.visit-planning p:not(.eyebrow){font-size:16px}.artist-profile-page{gap:35px}.profile-portrait-concept{height:320px}.artist-profile-copy h1{font-size:58px;letter-spacing:-1px}.artist-profile-copy>.eyebrow{font-size:11px}.artist-profile-copy>.profile-lead{font-size:20px}.artist-profile-copy>p:not(.eyebrow){font-size:17px}.artist-profile-copy>p.profile-approval-note{font-size:13px}.profile-approach h2{font-size:32px}.profile-approach p{font-size:16px}.profile-next>div>a{font-size:16px}.gallery-toolbar{margin-bottom:30px}.gallery-toolbar>p{font-size:10px;line-height:1.8;letter-spacing:1.4px}.gallery-toolbar button{font-size:14px;padding:8px 12px}.inspiration-grid{grid-template-columns:1fr;gap:42px}.inspiration-card>button>img{height:440px;object-position:center 35%}.inspiration-card>span{font-size:11px}.inspiration-card h2{font-size:38px}.inspiration-card>p{font-size:16px;min-height:0;margin-top:15px}.inspiration-card:last-child:not(:first-child){display:block;grid-column:auto}.inspiration-card:last-child:not(:first-child)>span{margin-top:22px}.single-inspiration{grid-template-columns:1fr}.single-inspiration>article{display:block}.single-inspiration>article>button>img{height:460px}.single-inspiration>article>span{margin-top:22px}.single-inspiration>article>.text-link{margin-bottom:0}.lookbook-page .section-note{font-size:13px;text-align:left;line-height:1.9}.real-social-links .button{font-size:14px;gap:10px}.testimonial-inner>.eyebrow{font-size:10px}.review-live{min-height:285px}.review-live>p{font-size:13px}.review-source{font-size:12px}.visit-section{padding-top:55px}.visit-info{grid-template-columns:1fr;gap:23px}.visit-info>div:last-child{grid-column:auto}.visit-info span,.visit-info strong{font-size:16px}.visit-info small{font-size:13px}.visit-copy>p:not(.eyebrow){font-size:17px}.visit-copy>.eyebrow{font-size:10px}.map-card small{font-size:12px}.map-caption{font-size:8px}.faq-section .eyebrow{font-size:10px}.faq-item>button{font-size:16px;line-height:1.7}.faq-item p{font-size:16px;line-height:1.85}.final-cta .eyebrow{font-size:10px}.final-cta .button{font-size:14px;min-width:265px}.final-cta p:last-child{font-size:13px}.booking-page{padding:30px 14px 45px}.booking-inline{padding:22px 16px}.booking-inline .booking-brand{font-size:9px;letter-spacing:1px;padding:0;gap:8px}.booking-inline .demo-badge{font-size:8px;padding:3px 6px;letter-spacing:.5px}.booking-inline .booking-steps{gap:4px}.booking-inline .booking-steps>li{font-size:12px;padding:16px 0;gap:6px;flex-direction:column;align-items:flex-start;line-height:1.6}.booking-inline .booking-steps>li>span:first-child{width:23px;height:23px;font-size:11px}.booking-inline .booking-heading .eyebrow{font-size:9px;letter-spacing:1.4px}.booking-inline .booking-heading h2{font-size:34px;line-height:1.1}.booking-inline .booking-notice{font-size:13px}.booking-inline .booking-main .booking-tabs button{font-size:13px;padding:9px 11px}.booking-inline .service-option{padding:16px 13px;gap:14px}.booking-inline .service-option strong{font-size:16px}.booking-inline .service-description{font-size:15px}.booking-inline .service-meta{font-size:13px;gap:8px}.booking-inline .select-check{width:26px;height:26px}.booking-inline .booking-summary{padding:20px}.booking-inline .summary-service{font-size:15px}.booking-inline .summary-service small{font-size:13px}.booking-inline .booking-summary>.eyebrow{font-size:10px}.booking-inline .summary-details>span{font-size:14px}.booking-inline .summary-total>span{font-size:14px}.booking-inline .summary-total>strong{font-size:30px}.booking-inline .booking-summary>.fine-print{font-size:12px}.booking-inline .booking-footer{bottom:0;padding:17px 0 2px;gap:15px}.booking-inline .booking-footer>.button{font-size:14px;min-width:143px;padding:11px 14px;gap:14px}.booking-inline .booking-footer>.text-link{font-size:13px;gap:7px;white-space:nowrap}.booking-inline .artist-option{padding:14px 11px;gap:12px}.booking-inline .artist-option strong{font-size:15px}.booking-inline .artist-option small{font-size:13px}.booking-inline .artist-initial{width:35px;height:41px;font-size:29px}.booking-inline .calendar-top>strong{font-size:16px}.booking-inline .date-options{gap:5px}.booking-inline .date-options>button>span{font-size:11px}.booking-inline .date-options>button>strong{font-size:21px}.booking-inline .date-options>button{padding:12px 0}.booking-inline .field-label{font-size:14px}.booking-inline .field-label>span{font-size:12px}.booking-inline .time-options>button{font-size:14px;padding:12px 5px}.booking-inline .details-fields>label{font-size:14px}.booking-inline .details-fields input,.booking-inline .details-fields textarea{font-size:16px}.booking-inline .booking-success h2{font-size:52px}.booking-inline .booking-success>.button{font-size:13px;gap:12px}.booking-page-support{font-size:14px;line-height:1.9;padding:25px 12px 0}.cart-page{padding-top:35px;min-height:430px}.cart-item{grid-template-columns:65px 1fr auto;gap:14px;padding:22px 0}.cart-item>img{width:65px;height:91px}.cart-item h3{font-size:25px}.cart-category{font-size:10px;letter-spacing:.7px}.cart-item p{font-size:13px}.cart-item>strong{font-size:14px;padding-top:24px;max-width:85px;text-align:right}.cart-remove{font-size:13px;padding-top:9px}.cart-order-summary{padding:25px}.cart-order-summary>.eyebrow{font-size:10px}.cart-order-summary>div{font-size:14px}.cart-subtotal>strong{font-size:33px}.empty-cart h2{font-size:44px}.empty-cart>p{font-size:16px}.cart-drawer{padding:45px 23px 30px;max-width:100vw;width:100vw}.cart-drawer h2{font-size:44px}.cart-drawer .eyebrow{font-size:10px}.cart-drawer-intro{font-size:15px}.drawer-cart-content .cart-item{grid-template-columns:60px 1fr auto;gap:12px}.drawer-cart-content .cart-item>img{width:60px;height:87px}.drawer-cart-content .cart-item h3{font-size:24px}.drawer-cart-content .cart-item>strong{font-size:14px}.drawer-cart-content .cart-order-summary{padding:22px}.empty-cart-icon{width:65px;height:65px}.site-footer{padding:45px 25px 85px}.footer-main{display:grid;grid-template-columns:1fr;gap:30px}.footer-main>div:first-child{grid-column:auto;display:flex;align-items:center;gap:25px}.brand-footer.original-brand,.brand-footer.original-brand img{width:105px;height:105px;min-width:105px}.footer-main>div:first-child>p{font-size:14px;line-height:1.9;margin:0}.footer-links{grid-template-columns:1fr 1fr;gap:13px 20px;font-size:15px}.footer-contact{gap:12px}.footer-contact>a:first-child{font-size:22px}.footer-contact>span{font-size:15px}.footer-socials{margin-top:7px;gap:13px}.footer-socials>a{font-size:15px;padding:9px 15px;gap:10px}.footer-bottom{font-size:11px;gap:10px;padding-top:23px}.mobile-booking{padding:12px 20px max(12px,env(safe-area-inset-bottom));gap:14px}.mobile-booking>.button{font-size:14px;min-height:42px;padding:10px 17px}.mobile-cart-link{font-size:13px;line-height:1.5;gap:8px}.not-found-actions{flex-wrap:wrap}.section-note{font-size:13px}}
+@media(max-width:374px){.site-header{padding:0 15px;gap:10px}.nav-actions{gap:12px}.header-book{font-size:13px;padding:10px 12px}.original-brand,.original-brand img{width:70px;height:70px;min-width:70px}.hero-content h1{font-size:42px}.care-strip>p{font-size:10px}.offering-copy h3{font-size:24px}.offering>p{font-size:14px}.page-intro h1{font-size:44px}.page-intro-description{font-size:16px}.artist-card{grid-template-columns:85px 1fr;column-gap:16px}.artist-art{height:220px}.artist-card>p{font-size:14px}.artist-card>.text-link{font-size:14px}.cart-item{grid-template-columns:55px 1fr;gap:12px}.cart-item>img{width:55px;height:80px}.cart-item>strong{grid-column:2;max-width:none;padding:0;text-align:left}.drawer-cart-content .cart-item{grid-template-columns:55px 1fr}.drawer-cart-content .cart-item>strong{grid-column:2;padding:0}.cart-drawer{padding-left:20px;padding-right:20px}.mobile-booking{padding-left:15px;padding-right:15px}.mobile-cart-link{font-size:12px}.mobile-booking>.button{font-size:13px;padding:10px 13px}.footer-main>div:first-child{gap:20px}.footer-main>div:first-child>p{font-size:13px}.brand-footer.original-brand,.brand-footer.original-brand img{width:90px;height:90px;min-width:90px}.booking-inline .booking-brand{font-size:8px}.booking-inline .demo-badge{font-size:7px}.booking-inline .booking-steps>li{font-size:11px}.booking-inline .booking-heading h2{font-size:31px}.booking-inline .booking-footer>.button{min-width:126px;font-size:13px;gap:10px}.booking-inline .booking-footer>.text-link{font-size:12px}.booking-inline .booking-main .booking-tabs button{font-size:12px}.booking-inline .date-options>button>span{font-size:10px}.booking-inline .time-options>button{font-size:13px}}

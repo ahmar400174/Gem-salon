@@ -1,0 +1,86 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import React,{act} from 'react';
+import {createServer} from 'vite';
+import {JSDOM} from 'jsdom';
+import gsap from 'gsap';
+import {ScrollTrigger} from 'gsap/ScrollTrigger';
+
+test('Services, cart persistence, removal, clear cart, and the four-step booking work together',async()=>{
+  const vite=await createServer({server:{middlewareMode:true},appType:'custom'});
+  const dom=new JSDOM('<!doctype html><html><head><meta name="description" content=""></head><body><div id="root"></div></body></html>',{url:'https://gems.example/services',pretendToBeVisual:true});
+  const originals=new Map();
+  const setGlobal=(key,value)=>{originals.set(key,Object.getOwnPropertyDescriptor(globalThis,key));Object.defineProperty(globalThis,key,{value,writable:true,configurable:true});};
+  for(const key of ['window','document','navigator','HTMLElement','HTMLDialogElement','sessionStorage'])setGlobal(key,dom.window[key]);
+  setGlobal('getComputedStyle',dom.window.getComputedStyle.bind(dom.window));
+  setGlobal('requestAnimationFrame',dom.window.requestAnimationFrame.bind(dom.window));
+  setGlobal('cancelAnimationFrame',dom.window.cancelAnimationFrame.bind(dom.window));
+  setGlobal('IS_REACT_ACT_ENVIRONMENT',true);
+  dom.window.matchMedia=()=>({matches:false,addListener(){},removeListener(){},addEventListener(){},removeEventListener(){}});
+  dom.window.scrollTo=()=>{};
+  dom.window.HTMLDialogElement.prototype.showModal=function(){this.setAttribute('open','');};
+  dom.window.HTMLDialogElement.prototype.close=function(){this.removeAttribute('open');};
+  gsap.ticker.wake();
+  const {default:App}=await vite.ssrLoadModule('/src/App.jsx');
+  const {createRoot}=await import('react-dom/client');
+  let root;
+  const mount=async path=>{if(root)await act(()=>root.unmount());root=createRoot(document.getElementById('root'));await act(()=>root.render(React.createElement(App,{initialPath:path})));};
+  const click=async element=>{assert.ok(element,'Clickable element exists');await act(()=>element.click());};
+  const buttonWithText=(scope,text)=>[...scope.querySelectorAll('button')].find(button=>button.textContent.trim()===text);
+  try{
+    await mount('/services');
+    await click([...document.querySelectorAll('.category-sidebar button')].find(button=>button.textContent.startsWith('Color & blonding')));
+    assert.match(document.querySelector('.catalog-services').textContent,/Dimensional balayage/);
+    await click(document.querySelector('.catalog-service .button'));
+    assert.ok(document.querySelector('.cart-drawer[open]'));
+    assert.equal(document.querySelector('.cart-count').textContent,'1');
+    assert.deepEqual(JSON.parse(sessionStorage.getItem('gems-service-cart')),['balayage']);
+    assert.match(document.querySelector('.cart-subtotal').textContent,/\$165\+/);
+    await click(document.querySelector('.dialog-close'));
+    assert.equal(document.querySelector('.catalog-service .button').textContent.trim(),'View in cart');
+    await click(document.querySelector('.catalog-service .button'));
+    assert.equal(document.querySelector('.cart-count').textContent,'1','Adding an existing service does not duplicate it');
+    await click(document.querySelector('.cart-remove'));
+    assert.equal(document.querySelector('.cart-count').textContent,'0');
+    assert.ok(document.querySelector('.empty-cart'));
+    await click(document.querySelector('.dialog-close'));
+    await click(document.querySelector('.catalog-service .button'));
+    await click(document.querySelector('.dialog-close'));
+    await click([...document.querySelectorAll('.category-sidebar button')].find(button=>button.textContent.startsWith('Treatments')));
+    await click(document.querySelector('.catalog-service .button'));
+    assert.match(document.querySelector('.cart-subtotal').textContent,/\$210\+/);
+    await click(document.querySelector('.dialog-close'));
+    await mount('/cart');
+    assert.equal(document.querySelectorAll('.cart-item').length,2,'Cart survives page navigation');
+    assert.match(document.querySelector('.cart-order-summary').textContent,/3 hr/);
+    await click(document.querySelector('.clear-cart'));
+    assert.ok(document.querySelector('.empty-cart'));
+    assert.deepEqual(JSON.parse(sessionStorage.getItem('gems-service-cart')),[]);
+
+    await mount('/book?services=balayage,gloss&artist=jasmine');
+    assert.match(document.querySelector('.summary-total').textContent,/\$210\+/);
+    assert.ok(!document.querySelector('.booking-footer button[type="submit"]').disabled);
+    await click(document.querySelector('.booking-footer button[type="submit"]'));
+    const jasmine=[...document.querySelectorAll('.artist-option')].find(button=>button.textContent.includes('Jasmine'));
+    assert.equal(jasmine.getAttribute('aria-pressed'),'true');
+    await click(document.querySelector('.booking-footer button[type="submit"]'));
+    assert.ok(document.querySelector('.booking-footer button[type="submit"]').disabled,'A date and time are required');
+    await click(document.querySelector('.date-options button:not(:disabled)'));
+    await click(document.querySelector('.time-options button:not(:disabled)'));
+    await click(document.querySelector('.booking-footer button[type="submit"]'));
+    assert.ok(document.querySelector('input[name="email"][type="email"]'));
+    const setValue=async(name,value)=>{const input=document.querySelector(`input[name="${name}"]`);await act(()=>{Object.getOwnPropertyDescriptor(dom.window.HTMLInputElement.prototype,'value').set.call(input,value);input.dispatchEvent(new dom.window.Event('input',{bubbles:true}));});};
+    await setValue('name','Demo Guest');
+    await setValue('email','demo@example.com');
+    await act(()=>document.querySelector('.booking-inline form').dispatchEvent(new dom.window.Event('submit',{bubbles:true,cancelable:true})));
+    assert.match(document.querySelector('.booking-success').textContent,/Your demo appointment plan is ready/);
+    assert.match(document.querySelector('.booking-success').textContent,/No appointment was booked/);
+    assert.ok(document.querySelector('.booking-success a[href="https://gems-107467.square.site/"]'));
+    assert.ok(!sessionStorage.getItem('gems-service-cart').includes('demo@example.com'),'Contact information is never persisted in the cart');
+  }finally{
+    if(root)await act(()=>root.unmount());
+    ScrollTrigger.killAll();ScrollTrigger.disable();gsap.ticker.sleep();
+    await vite.close();dom.window.close();
+    for(const [key,descriptor] of originals){if(descriptor)Object.defineProperty(globalThis,key,descriptor);else delete globalThis[key];}
+  }
+});

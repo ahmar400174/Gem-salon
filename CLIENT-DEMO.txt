@@ -1,0 +1,13 @@
+GEMS SALON — LUXURY WEBSITE CONCEPT
+
+Open GEMS-client-preview.html in Chrome or Edge.
+Everything you need to explore the website is in this file.
+
+Try the service categories, artist profiles, inspiration gallery,
+and “Book an appointment” to explore the four-step planning experience.
+
+This is a client concept preview. Photography is conceptual; service
+prices and times are samples. The demo does not book appointments
+or send your details to the salon.
+
+Real appointments: https://gems-107467.square.site/

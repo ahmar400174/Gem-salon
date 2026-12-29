@@ -61,6 +61,16 @@ The build produces deployable pages in `dist/` and a portable `GEMS-client-previ
 
 ## Deployment
 
+### Vercel
+
+Deploy the repository root, which contains `package.json`, `vercel.json`, `src/`, `scripts/`, and `public/`. These application files must be committed and pushed to GitHub; a README-only repository can deploy successfully while serving Vercel's `404 NOT_FOUND` page.
+
+The tracked configuration sets Framework Preset **Vite**, Install Command **npm ci**, Build Command **npm run build**, and Output Directory **dist**. Node.js is pinned to **24.x**. The build creates `dist/index.html` and all eleven page routes. Do not set Root Directory to `public`, `dist`, or the separate ChatGPT Sites checkout. For this repository, leave Root Directory at the repository root (`./`).
+
+After pushing the source files, check the newest deployment in Vercel and open `/`, `/about`, `/services`, `/artists/cassondra`, `/cart`, and `/book` directly. The generated page files support direct visits and refreshes without rewriting missing assets to the homepage.
+
+### ChatGPT Sites
+
 ChatGPT Sites project: `appgprj_6b33aa679d1c8191b1dc1c5b3b80ef51`.
 
 The source checkout is `sites/gems-salon-client-demo/`, with `.openai/hosting.json` declaring `dist` as the static output. Copy the current source and built output there before using the Sites source workflow and publishing. `sites/deployment.json` records the latest confirmed publication. Preserve the public audience and existing Site identity during updates. `vercel.json` also describes a compatible static Vite deployment.

@@ -1,0 +1,12 @@
+node_modules/
+.vercel/
+.openai/
+dist/
+.data/
+*.log
+gems-source.html
+gems-data.json
+artifacts/
+sites/
+GEMS-client-preview.html
+*.zip
